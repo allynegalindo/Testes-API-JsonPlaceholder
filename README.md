@@ -2,7 +2,7 @@
 
 Este projeto contém testes automatizados para a API JSONPlaceholder, incluindo testes de endpoints REST e geração de relatórios detalhados.
 
-## 🚀 Início Rápido
+## 🩷 Para você iniciar amigo QA vai precisar de:
 
 1. Clone o repositório:
 ```bash
@@ -79,7 +79,7 @@ testes-automatizados-api/
 |----------|-----------|---------|
 | BASE_URL | URL base da API | https://jsonplaceholder.typicode.com |
 
-## 🤝 Contribuindo
+## 🩷 Contribuindo
 
 1. Configure o ambiente conforme instruções acima
 2. Execute os testes para garantir que tudo está funcionando
