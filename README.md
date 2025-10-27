@@ -2,7 +2,7 @@
 
 Este projeto contém testes automatizados para a API JSONPlaceholder, incluindo testes de endpoints REST e geração de relatórios detalhados.
 
-## 🩷 Para você iniciar amigo QA vai precisar de:
+## 🩷 Para iniciar você vai precisar de:
 
 1. Clone o repositório:
 ```bash
