@@ -1,0 +1,28 @@
+# Dependências
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ambiente
+.env
+
+# Relatórios e Cobertura (gerados automaticamente)
+coverage/
+reports/
+*.lcov
+
+# IDEs e editores
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+logs
+*.log
+
+# Cache
+.npm
+.eslintcache
